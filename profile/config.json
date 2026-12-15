@@ -1,0 +1,134 @@
+{
+  "username": "Manu-Soni",
+  "name": "MANU",
+  "role": "B.Tech CSE (AI & ML) Student | Python Developer | Building AI-powered assistants and exploring intelligent automation.",
+  "location": "Vadodara, Gujarat, India.",
+  "github": "https://github.com/Manu-Soni",
+  "startYear": null,
+  "avatar": "profile/assets/avatar.jpg",
+  "about": [
+    {
+      "message": "Building J.A.R.V.I.S., an advanced personal AI assistant using Python, with voice interaction, web intelligence, persistent memory and Windows computer control.",
+      "date": null
+    },
+    {
+      "message": "Learning Python, Artificial Intelligence, Machine Learning, Git and improving problem-solving skills.",
+      "date": null
+    },
+    {
+      "message": "Working on projects including House Price Prediction, Student to Contributor and AI-ML-Learning-Journey.",
+      "date": null
+    },
+    {
+      "message": "Started my programming and development journey",
+      "date": null
+    }
+  ],
+  "stack": [
+    {
+      "name": "Python",
+      "icon": "siPython"
+    },
+    {
+      "name": "C",
+      "icon": "siC"
+    },
+    {
+      "name": "HTML5",
+      "icon": "siHtml5"
+    },
+    {
+      "name": "CSS3",
+      "icon": "siCss"
+    },
+    {
+      "name": "Git",
+      "icon": "siGit"
+    },
+    {
+      "name": "GitHub",
+      "icon": "siGithub"
+    },
+    {
+      "name": "VS Code",
+      "icon": "line:vscode"
+    }
+  ],
+  "projects": [
+    {
+      "name": "J.A.R.V.I.S.",
+      "repo": "Manu-Soni/JARVIS-AI",
+      "url": "https://github.com/Manu-Soni/JARVIS-AI",
+      "description": "An intelligent personal AI assistant featuring natural conversations, voice recognition, web research, persistent memory and Windows computer automation.",
+      "tags": [
+        "AI Assistant",
+        "Automation",
+        "Python"
+      ]
+    },
+    {
+      "name": "Student to Contributor",
+      "repo": "Manu-Soni/student-to-contributor",
+      "url": "https://github.com/Manu-Soni/student-to-contributor",
+      "description": "A project focused on helping students explore open-source contributions and develop their developer journey.",
+      "tags": [
+        "Open Source",
+        "Development",
+        "Learning"
+      ]
+    },
+    {
+      "name": "AI-ML-Learning-Journey",
+      "repo": "Manu-Soni/AI-ML-Learning-Journey",
+      "url": "https://github.com/Manu-Soni/AI-ML-Learning-Journey",
+      "description": "My practical learning journey in Artificial Intelligence and Machine Learning, documenting concepts, experiments and projects.",
+      "tags": [
+        "AI",
+        "Machine Learning",
+        "Python"
+      ]
+    },
+    {
+      "name": "House Price Prediction",
+      "repo": "Manu-Soni/House-Price-Prediction",
+      "url": "https://github.com/Manu-Soni/House-Price-Prediction",
+      "description": "A machine learning project focused on predicting house prices using data and predictive modelling.",
+      "tags": [
+        "Machine Learning",
+        "Data Science",
+        "Prediction"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "name": "Instagram",
+      "label": "Instagram",
+      "url": "https://www.instagram.com/allabout.manu_/?__pwa=1",
+      "icon": "siInstagram"
+    },
+    {
+      "name": "GitHub",
+      "label": "GitHub",
+      "url": "https://github.com/Manu-Soni",
+      "icon": "siGithub"
+    },
+    {
+      "name": "LinkedIn",
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/manu-soni-5b5330453",
+      "icon": "line:linkedin"
+    },
+    {
+      "name": "Email",
+      "label": "Email",
+      "url": "mailto:sonimanu593@gmail.com",
+      "icon": "line:mail"
+    }
+  ],
+  "avatarCrop": {
+    "x": 0.5,
+    "y": 0.03,
+    "size": 0.64
+  }
+}
